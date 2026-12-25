@@ -2,6 +2,12 @@
 
 Personal developer portfolio built with **React 19**, **Vite**, and **Framer Motion**.
 
+## Links
+
+- **Live Portfolio:** https://shravan-mali.github.io/Shravan-Mali/
+- **Repository:** https://github.com/Shravan-mali/Shravan-Mali
+- **IP Recon Tool Repository:** https://github.com/Shravan-mali/IP-Recon-Tool
+
 ## Highlights
 
 - Animated `< Shravan Mali />` SVG splash intro
